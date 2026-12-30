@@ -2,6 +2,8 @@
 
 Physics-based mesh slicing game. Cut objects in **Static Slice** campaign mode, or play **Fifty-Fifty** volley: objects are thrown over a wall and you try to split them down the middle.
 
+First prototype video (31 August 2026): [watch on X](https://x.com/FaceForGames/status/2094558529658978515)
+
 This prototype is documented with the Face For Games projects. It is not listed on [FaceForGames.com](https://FaceForGames.com).
 
 ## Documentation
